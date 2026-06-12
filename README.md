@@ -105,3 +105,21 @@ Important paper artifacts:
 - `fig_example_reconstruction_15db.png`
 - `fig_example_reconstruction_30db.png`
 - `model_complexity.csv`
+## Dataset
+
+This work uses the DeepMIMO dataset generated from the O1_3.5_V3 scenario.
+
+Dataset source:
+https://www.deepmimo.net/
+
+Scenario:
+
+* O1_3.5_V3
+
+The processed dataset file `H_filtered.npy` is not included in this repository because it is derived from the publicly available DeepMIMO dataset and exceeds GitHub file size limits.
+
+To reproduce the experiments:
+
+1. Download the O1_3.5_V3 scenario from DeepMIMO.
+2. Run the dataset preprocessing script.
+3. Place the generated `H_filtered.npy` file inside the `dataset/` directory.
