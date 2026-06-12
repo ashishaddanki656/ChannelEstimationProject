@@ -1,0 +1,33 @@
+{
+  "dataset_path": "dataset/H_filtered.npy",
+  "dataset_shape": [
+    41736,
+    64,
+    64,
+    2
+  ],
+  "num_test_samples": 200,
+  "test_ratio": 0.2,
+  "split_random_state": 42,
+  "test_random_state": 2026,
+  "snr_list_db": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "snr_max_for_conditioning": 30.0,
+  "pilot_modulation": "QPSK",
+  "noise_model": "AWGN",
+  "metric": "NMSE in dB",
+  "classical_baseline": "Diagonal Wiener shrinkage estimator using per-resource-element channel power estimated from the training split.",
+  "deep_model_note": "Five deep estimators are compared: CNN, Residual CNN, Transformer, Hybrid, and Dual-Domain Refiner.",
+  "cnn_model_path": "results/cnn/baseline_best_model.keras",
+  "residual_model_path": "results/residual/baseline_best_model.keras",
+  "hybrid_model_path": "results/baseline/baseline_best_model.keras",
+  "transformer_model_path": "results/transformer_v2/final_model.keras",
+  "dual_domain_model_path": "results/dual_domain_finetuned/dual_domain_best_model.keras"
+}

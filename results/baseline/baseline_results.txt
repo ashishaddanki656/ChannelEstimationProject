@@ -1,0 +1,13 @@
+Baseline Hybrid Model Results
+
+Validation NMSE:
+-16.39 dB
+
+Architecture:
+Multi-Scale CNN + Residual + SE + Transformer
+
+Dataset:
+DeepMIMO Urban Ray-Tracing
+
+Training:
+Dynamic SNR (0–30 dB)

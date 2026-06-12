@@ -1,0 +1,6 @@
+model,parameters,input_shape,output_shape
+CNN,75202,"(None, 64, 64, 2)","(None, 64, 64, 2)"
+Residual_CNN,444482,"(None, 64, 64, 2)","(None, 64, 64, 2)"
+Transformer,2035938,"(None, 64, 64, 2)","(None, 64, 64, 2)"
+Hybrid,726114,"(None, 64, 64, 2)","(None, 64, 64, 2)"
+Dual_Domain_Refiner,950180,"(None, 64, 64, 2)","(None, 64, 64, 2)"

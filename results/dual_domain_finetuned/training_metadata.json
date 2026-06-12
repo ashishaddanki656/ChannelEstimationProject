@@ -1,0 +1,20 @@
+{
+  "baseline_model_path": "results/baseline/baseline_best_model.keras",
+  "best_model_path": "results/dual_domain_finetuned/dual_domain_best_model.keras",
+  "final_model_path": "results/dual_domain_finetuned/final_model.keras",
+  "loss": "spatial_nmse + alpha * fft2d_nmse",
+  "dual_domain_alpha": 0.15,
+  "warmup_epochs": 3,
+  "finetune_epochs": 20,
+  "train_base": true,
+  "snr_list": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "seed": 42
+}

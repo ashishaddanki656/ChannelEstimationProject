@@ -1,0 +1,6 @@
+Model,Parameters,Inference_ms
+CNN,75202,69.753
+Residual CNN,444482,69.469
+Transformer,2035938,66.302
+Hybrid,726114,123.996
+Dual-Domain Refiner,950180,128.328

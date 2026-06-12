@@ -1,0 +1,23 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local editor settings
+.vscode/
+
+# Large datasets and trained model checkpoints
+dataset/*.npy
+results/**/*.keras
+*.keras
+
+# Training scratch outputs
+results/**/training_history.json
+results/**/training_log.csv
+results/**/training_curves.png
+
+# OS files
+.DS_Store
+Thumbs.db

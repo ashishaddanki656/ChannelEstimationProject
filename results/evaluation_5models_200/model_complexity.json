@@ -1,0 +1,32 @@
+[
+  {
+    "model": "CNN",
+    "parameters": 75202,
+    "input_shape": "(None, 64, 64, 2)",
+    "output_shape": "(None, 64, 64, 2)"
+  },
+  {
+    "model": "Residual_CNN",
+    "parameters": 444482,
+    "input_shape": "(None, 64, 64, 2)",
+    "output_shape": "(None, 64, 64, 2)"
+  },
+  {
+    "model": "Transformer",
+    "parameters": 2035938,
+    "input_shape": "(None, 64, 64, 2)",
+    "output_shape": "(None, 64, 64, 2)"
+  },
+  {
+    "model": "Hybrid",
+    "parameters": 726114,
+    "input_shape": "(None, 64, 64, 2)",
+    "output_shape": "(None, 64, 64, 2)"
+  },
+  {
+    "model": "Dual_Domain_Refiner",
+    "parameters": 950180,
+    "input_shape": "(None, 64, 64, 2)",
+    "output_shape": "(None, 64, 64, 2)"
+  }
+]
